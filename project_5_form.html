@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./public/css/styles.css">
+    <title>Contact Form</title>
+</head>
+
+<body class="flex justify-center items-center bg-gray-100 px-4 min-h-screen">
+
+    <form class="space-y-6 bg-white shadow-md p-8 rounded-lg w-full max-w-lg">
+
+        <h1 class="font-bold text-gray-800 text-2xl text-center">Contact Us</h1>
+
+        <!-- sm:text-lg means "apply text-lg only when the screen width is 640px or wider (greater)" -->
+        <div class="gap-4 grid grid-cols-1 md:grid-cols-2">
+            <input type="text" placeholder="First Name" class="px-4 py-2 border border-blue-800 rounded-md">
+            <input type="text" placeholder="Last Name" class="px-4 py-2 border border-blue-800 rounded-md">
+        </div>
+
+        <input type="email" placeholder="Your Email" class="px-4 py-2 border border-blue-800 rounded-md w-full">
+        <textarea rows="5" placeholder="Enter your Message"
+            class="px-4 py-2 border border-blue-800 rounded-md w-full"></textarea>
+
+        <label class="inline-flex items-center space-x-2">
+            <input type="checkbox" class="w-5 h-5 text-blue-500">
+            <span class="text-gray-700 text-sm">I agree to the terms and conditions</span>
+        </label>
+
+        <button type="submit" class="bg-blue-700 p-2 rounded-md w-full font-semibold text-white">Submit</button>
+
+    </form>
+
+</body>
+
+</html>

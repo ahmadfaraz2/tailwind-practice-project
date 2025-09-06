@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./public/css/styles.css">
+    <title>Tailwind CSS</title>
+</head>
+
+<body>
+
+    <div class="m-4 p-4">
+
+        <h1 class="font-bold text-white text-2xl text-center">Tailwind CSS</h1>
+
+        <h1 class="bg-pink-500 m-5">this is h1 tag</h1>
+        <h2 class="bg-yellow-400 m-5 text-lg text-center">this is h2 tag</h2>
+        <h1 class="bg-white m-5 font-bold text-2xl text-right">this is brand new h1</h1>
+        <h1 class="bg-black m-5 p-4 font-bold text-yellow-400 text-2xl uppercase tracking-widest">Web Dev Mastery</h1>
+
+        <p
+            class="bg-white shadow-2xl shadow-blue-400 m-5 p-5 border-4 rounded-2xl font-bold text-red-500 leading-loose">
+            <span class="bg-black p-1 text-white">class: leading-loose for line height</span>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Necessitatibus amet ipsam perspiciatis unde earum
+            quasi corrupti facilis asperiores dolore pariatur, sint minus fuga laborum tempore alias dignissimos quo
+            architecto consequatur! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Excepturi iure eum
+            doloremque tenetur architecto facilis commodi molestiae, unde quam dolore ab est nemo voluptatum accusamus
+            dolor odio quaerat aspernatur. Voluptatem quisquam omnis, quae magni dolores perferendis unde repellendus
+            mollitia corrupti illo sunt eligendi libero pariatur rem nam. Commodi, expedita quibusdam.
+        </p>
+
+        <h1 class="sm:hidden md:block bg-blue-900 p-4 md:p-8 md:font-bold text-white md:text-lg">This is responsive
+            Design</h1>
+
+        <!-- 12 Column Grid System -->
+        <div class="gap-4 grid grid-cols-12 mt-6">
+            <div class="col-span-6 sm:col-span-2 md:col-span-3 bg-blue-100 p-4">Columns</div>
+            <div class="col-span-6 sm:col-span-2 md:col-span-3 bg-green-300 p-4">Columns</div>
+            <div class="col-span-6 sm:col-span-2 md:col-span-3 bg-fuchsia-400 p-4">Columns</div>
+            <div class="col-span-6 sm:col-span-2 md:col-span-3 bg-green-300 p-4">Columns</div>
+            <div class="col-span-6 sm:col-span-2 md:col-span-3 bg-blue-300 p-4">Columns</div>
+            <div class="col-span-6 sm:col-span-2 md:col-span-3 bg-pink-300 p-4">Columns</div>
+        </div>
+
+
+        <div class="gap-4 grid grid-cols-3 mt-5">
+            <div class="bg-blue-200 p-4 font-bold text-2xl text-center">1</div>
+            <div class="bg-blue-300 p-4 font-bold text-2xl text-center">2</div>
+            <div class="bg-blue-400 p-4 font-bold text-2xl text-center">3</div>
+        </div>
+
+    </div>
+
+    <!--  sm: 640px md: 768px lg: 1024px -->
+    <!-- sm:text-lg means "apply text-lg only when the screen width is 640px or wider" -->
+
+    <div class="bg-gray-400 m-5 p-5">
+
+        <p class="text-sm md:text-lg lg:text-xl">
+            This text gets larger on bigger screens.
+        </p>
+
+    </div>
+
+
+</body>
+
+</html>

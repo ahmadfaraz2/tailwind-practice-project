@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./public/css/styles.css">
+    <title>Flex Box</title>
+</head>
+
+<body>
+    <div class="flex justify-center bg-amber-500 h-32">
+        <div>Item 1</div>
+        <div>Item 2</div>
+    </div>
+
+    <div class="md:flex flex-wrap justify-around items-center gap-4 space-y-4 bg-gray-200 mt-10 h-64">
+        <div class="bg-blue-500 shadow-md p-4 rounded-lg text-white">Centered Item 1</div>
+        <div class="bg-green-400 shadow-md p-4 rounded-lg text-white">Centered Item 2</div>
+        <div class="bg-pink-400 shadow-md p-4 rounded-lg text-white">Centered Item 3</div>
+    </div>
+
+    <div class="flex justify-center items-center gap-4 mt-10">
+        <div class="items-center bg-green-400 w-40 h-40 text-center">Box 2</div>
+        <div class="bg-blue-400 w-40 h-40 text-center">Box 1</div>
+    </div>
+
+    <!-- grid-cols-  “I want this container to have 2, 3, 4, etc. columns -->
+    <div class="gap-4 grid grid-cols-3 mt-4">
+        <div class="bg-red-200">1</div>
+        <div class="bg-red-300">2</div>
+        <div class="bg-red-400">3</div>
+        <div class="bg-red-500">4</div>
+    </div>
+
+
+<!-- So the first item stretches across column 1 and column 2, and the next item sits in column 3. -->
+    <div class="gap-4 grid grid-cols-3">
+        <div class="col-span-2 bg-blue-300">Span 2 columns</div>
+        <div class="bg-blue-500">Span 1 column</div>
+    </div>
+
+
+</body>
+
+</html>

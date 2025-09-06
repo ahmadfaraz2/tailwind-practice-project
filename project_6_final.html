@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./public/css/styles.css">
+    <title>SaaS Application</title>
+</head>
+
+<body class="bg-gray-900 text-gray-100">
+
+    <!-- sm:text-lg means "apply text-lg only when the screen width is 640px or wider (greater)" -->
+
+    <!-- NavBar -->
+    <nav class="top-0 z-50 sticky flex justify-between items-center bg-gray-800 px-6 py-4 text-white">
+        <h1 class="font-bold text-blue-400 text-2xl">SaaSly</h1>
+
+        <ul class="hidden md:flex space-x-4">
+            <li><a class="hover:text-blue-400" href="#">Features</a></li>
+            <li><a class="hover:text-blue-400" href="#">Pricing</a></li>
+            <li><a class="hover:text-blue-400" href="#">Contact</a></li>
+        </ul>
+
+        <!-- Mobile Menu Icon -->
+        <div class="md:hidden text-2xl">
+            <button id="menu-btn" class="text-3xl">&#9776;</button>
+        </div>
+
+    </nav>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden mt-2 px-4">
+        <ul class="flex flex-col gap-4 font-medium text-white">
+            <li><a class="hover:text-blue-400" href="#">Features</a></li>
+            <li><a class="hover:text-blue-400" href="#">Pricing</a></li>
+            <li><a class="hover:text-blue-400" href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section
+        class="flex md:flex-row flex-col-reverse justify-center items-center gap-8 bg-gray-900 shadow-lg px-12 py-6">
+
+        <div class="space-y-4 md:w-1/2 md:text-left text-center">
+            <h2 class="font-bold text-white text-4xl">Build your SaaS website faster</h2>
+            <p class="text-gray-400">Tailwind CSS lets you build modern, responsive design without using custom CSS.</p>
+            <button class="bg-blue-500 hover:bg-blue-600 px-6 py-2 rounded-md text-white">Get Started</button>
+        </div>
+
+        <div class="md:w-1/2">
+            <img class="shadow-md rounded-lg" src="https://cdn.pixabay.com/photo/2023/05/24/20/18/rose-8015781_1280.jpg"
+                alt="">
+        </div>
+
+    </section>
+
+    <!-- Features Section -->
+    <section class="bg-gray-600 shadow-md px-6 py-12">
+
+        <h2 class="mb-10 font-semibold text-white text-3xl text-center">Core Features</h2>
+
+        <div class="gap-6 grid grid-cols-12">
+
+            <div class="col-span-12 lg:col-span-4 bg-gray-700 shadow p-6 rounded-md text-center">
+                <h3 class="mb-2 font-bold text-white text-lg">Fast Performance</h3>
+                <p class="text-gray-300 text-sm">Optimized for speed and Performance.</p>
+            </div>
+
+            <div class="col-span-12 lg:col-span-4 bg-gray-700 p-6 rounded-md text-center">
+                <h3 class="mb-2 font-bold text-white text-lg">Responsive First</h3>
+                <p class="text-gray-300 text-sm">Mobile first layout for all devices.</p>
+            </div>
+
+            <div class="col-span-12 lg:col-span-4 bg-gray-700 p-6 rounded-md text-center">
+                <h3 class="mb-2 font-bold text-white text-lg">Easy Customization</h3>
+                <p class="text-gray-300 text-sm">Style with utilities only.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Pricing -->
+    <!-- sm:text-lg means "apply text-lg only when the screen width is 640px or wider (greater)" -->
+
+    <section class="bg-gray-900 px-12 py-6">
+        <h2 class="mb-10 font-semibold text-white text-3xl text-center">Pricing Plan</h2>
+
+        <div class="gap-6 grid md:grid-cols-3">
+
+            <div class="bg-gray-800 shadow-md p-6 rounded-lg text-center">
+                <h3 class="mb-2 font-bold text-white text-xl">Basic</h3>
+                <p class="mb-4 font-semibold text-blue-500 text-2xl">$19/mo</p>
+                <ul class="space-y-2 mb-4 text-gray-300 text-sm">
+                    <li>✔️ 1 Project</li>
+                    <li>✔️ Basic Support</li>
+                </ul>
+                <button class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded-md text-white">Choose Plan</button>
+            </div>
+
+            <div class="bg-gray-800 shadow-md p-6 rounded-lg text-center">
+                <h3 class="mb-2 font-bold text-white text-xl">Pro</h3>
+                <p class="mb-4 font-semibold text-blue-500 text-2xl">$49/mo</p>
+                <ul class="space-y-2 mb-4 text-gray-300 text-sm">
+                    <li>✔️ 10 Projects</li>
+                    <li>✔️ Priority Support</li>
+                </ul>
+                <button class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded-md text-white">Choose Plan</button>
+            </div>
+
+            <div class="bg-gray-800 shadow-md p-6 rounded-lg text-center">
+                <h3 class="mb-2 font-bold text-white text-xl">Enterprise</h3>
+                <p class="mb-4 font-semibold text-blue-500 text-2xl">$99/mo</p>
+                <ul class="space-y-2 mb-4 text-gray-300 text-sm">
+                    <li>✔️ Unlimited Projects</li>
+                    <li>✔️ 24/7 Support</li>
+                </ul>
+                <button class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded-md text-white">Choose Plan</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Contact Form -->
+    <!-- sm:text-lg means "apply text-lg only when the screen width is 640px or wider (greater)" -->
+
+    <section class="bg-gray-800 px-6 py-12">
+        <h2 class="mb-6 font-bold text-white text-2xl text-center">Contact Us</h2>
+
+        <form class="space-y-4 bg-gray-900 shadow mx-auto p-6 rounded max-w-2xl">
+
+            <!-- sm:text-lg means "apply text-lg only when the screen width is 640px or wider (greater)" -->
+            <div class="gap-4 grid grid-cols-1 md:grid-cols-2">
+                <input type="text" placeholder="First Name"
+                    class="bg-gray-800 px-4 py-2 border border-gray-700 rounded focus:ring-2 focus:ring-blue-500 w-full text-white">
+                <input type="text" placeholder="Last Name"
+                    class="bg-gray-800 px-4 py-2 border border-gray-700 rounded focus:ring-2 focus:ring-blue-500 w-full text-white">
+            </div>
+
+            <input type="email" placeholder="Your Email"
+                class="bg-gray-800 px-4 py-2 border border-gray-700 rounded focus:ring-2 focus:ring-blue-500 w-full text-white">
+            <textarea rows="5" placeholder="Enter your Message"
+                class="bg-gray-800 px-4 py-2 border border-gray-700 rounded focus:ring-2 focus:ring-blue-500 w-full text-white"></textarea>
+
+            <label class="inline-flex items-center space-x-2">
+                <input type="checkbox" class="w-5 h-5 text-blue-500">
+                <span class="text-gray-700 text-sm">I agree to the terms and conditions</span>
+            </label>
+
+            <button type="submit" class="bg-blue-700 p-2 rounded-md w-full font-semibold text-white">Submit</button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 mt-12 p-6 text-white">
+        <div class="gap-6 grid grid-cols-1 md:grid-cols-3 md:text-left text-center">
+            <div>
+                <h3 class="mb-2 font-bold text-xl">SaaSly</h3>
+                <p class="text-gray-400">&copy; 2025 all right reserved.</p>
+            </div>
+
+            <div>
+                <h4 class="mb-2 font-semibold">Links</h4>
+                <ul class="space-y-1 text-gray-300">
+                    <li><a href=""></a>Home</li>
+                    <li><a href=""></a>Pricing</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="mb-2 font-semibold">Follow Us</h4>
+                <ul class="flex justify-center md:justify-start space-x-4">
+                    <li><a href="">🐦</a></li>
+                    <li><a href="">📕</a></li>
+                    <li><a href="">📸</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>
